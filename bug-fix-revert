@@ -1,0 +1,34 @@
+# Task 8 - verify that the pull request is valid and show the forked repository it came from
+
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub/pulls/1 | grep -E '"number"|"state"|"title"|"merged"' | head -4
+  "number": 1,
+  "state": "open",
+  "title": "Revert the typo fix in simple-interest.sh",
+  "merged": false,
+
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub/pulls/1 | grep -A 8 '"head"'
+  "head": {
+    "label": "ruthsalvias:bug-fix-revert",
+    "ref": "bug-fix-revert",
+    "repo": {
+      "id": 1484630020,
+      "node_id": "R_kgDOWH2oBA",
+      "name": "mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "ruthsalvias/mcino-Introduction-to-Git-and-GitHub",
+      "owner": {
+
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub/pulls/1 | grep -A 8 '"base"'
+  "base": {
+    "label": "ruthsalvias:main",
+    "ref": "main",
+    "repo": {
+      "id": 1484630020,
+      "node_id": "R_kgDOWH2oBA",
+      "name": "mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "ruthsalvias/mcino-Introduction-to-Git-and-GitHub",
+      "owner": {
+
+# the head repository above is itself a fork of the IBM repository:
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub | grep -E '"full_name"|"fork":' | head -2
+  "full_name": "ruthsalvias/mcino-Introduction-to-Git-and-GitHub",
+  "fork": true,

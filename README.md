@@ -87,3 +87,15 @@ Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and
 
 This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file
 for the full text.
+
+## Git CLI task outputs
+
+The following files store the terminal and `curl` output of the Git CLI part of the
+final project:
+
+| File | Shows |
+| --- | --- |
+| `forked-repo` | that `ruthsalvias/mcino-Introduction-to-Git-and-GitHub` is a fork of the IBM repository |
+| `merge_branches` | `git checkout main` and `git merge bug-fix-typo`, with one file changed |
+| `bug-fix-revert` | that the pull request is valid and which forked repository it came from |
+| `github-branches` | the branch names and their status in the repository |

@@ -1,0 +1,9 @@
+$ git checkout main
+Your branch is up to date with 'origin/main'.
+Switched to branch 'main'
+
+$ git merge bug-fix-typo
+Updating ad95b0a..2db7d73
+Fast-forward
+ simple-interest.sh | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)

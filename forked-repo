@@ -1,0 +1,21 @@
+# Task 6 - verify that the repository is a fork of the IBM repository
+
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub | grep -E '"full_name"|"fork":' | head -2
+  "full_name": "ruthsalvias/mcino-Introduction-to-Git-and-GitHub",
+  "fork": true,
+
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub | grep -A 5 '"parent"'
+  "parent": {
+    "id": 1050225087,
+    "node_id": "R_kgDOPpkpvw",
+    "name": "mcino-Introduction-to-Git-and-GitHub",
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "private": false,
+
+$ curl -s https://api.github.com/repos/ruthsalvias/mcino-Introduction-to-Git-and-GitHub | grep -A 5 '"source"'
+  "source": {
+    "id": 1050225087,
+    "node_id": "R_kgDOPpkpvw",
+    "name": "mcino-Introduction-to-Git-and-GitHub",
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "private": false,

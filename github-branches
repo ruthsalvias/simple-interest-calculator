@@ -1,0 +1,22 @@
+# Task 9 - branch names and their status in the repository
+
+$ git branch -a
+* bug-fix-revert
+  bug-fix-typo
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-revert
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
+  remotes/upstream/main
+
+$ git branch -vv
+* bug-fix-revert 11bb904 [origin/bug-fix-revert] Revert "Fix typo in the author comment of simple-interest.sh"
+  bug-fix-typo   2db7d73 [origin/bug-fix-typo] Fix typo in the author comment of simple-interest.sh
+  main           2db7d73 [origin/main] Fix typo in the author comment of simple-interest.sh
+
+$ git status
+On branch bug-fix-revert
+Your branch is up to date with 'origin/bug-fix-revert'.
+
+nothing to commit, working tree clean
